@@ -1,0 +1,7 @@
+# Generated data files
+data/
+
+# Go build artifacts
+*.exe
+*.out
+/bin/
